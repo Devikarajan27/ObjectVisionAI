@@ -1,0 +1,17 @@
+# Core dependencies for Robotic Eye Vision Engine v2
+numpy>=1.23.0
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Required by MiDaS DPT depth models (PyTorch Hub)
+timm>=0.9.0
+
+# Asynchronous Web HUD Streaming Server
+fastapi>=0.100.0
+uvicorn>=0.22.0
+
+# Optional ONNX acceleration backend
+# onnxruntime>=1.15.0
+# onnxruntime-gpu>=1.15.0
